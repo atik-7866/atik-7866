@@ -1,6 +1,9 @@
 # 💫 About Me:
-I am currently Working on Web Development skills mostly the Backend Part with Node and the Database usage .<br> 
+I believe every interesting problem is an opportunity to build something meaningful. I enjoy mathematics, logical thinking and the challenge of turning complex ideas into simple, elegant solutions. 
 
+My journey took a new direction during my internship at Sprinklr. I went in thinking I was mainly interested in solving problems through competitive programming, but working on real backend challenges and building an MCP server that my team actually used changed my perspective. I realised I enjoy not just finding solutions, but building things that make a difference in how people work.
+
+Currently, I'm exploring backend engineering, AI agents and ways to turn ideas into practical products. I enjoy working with C++, Python and new technologies, and I'm always looking to learn something challenging.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atik-vohra-321b33288/) 
